@@ -12,4 +12,5 @@ Platformă web pentru cursuri online: autentificare, cursuri și lecții, teste,
 ## Echipa
 | Membru | Contribuție |
 |---|---|
-| Slanina Vladimir | structura inițială, branch `feature-elearning` |
+| Slanina Vladimir (`luckyvlad-ai`) | structura inițială, branch `feature-elearning` |
+| Coleg (`slaninavladimir`) | pagina „Despre platformă” (`despre.html`) |
