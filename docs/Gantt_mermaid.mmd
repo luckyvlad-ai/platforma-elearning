@@ -1,0 +1,36 @@
+gantt
+    title Platformă de e-learning
+    dateFormat YYYY-MM-DD
+    excludes weekends
+    section 1. Analiza cerințelor
+    1.1 Interviuri cu beneficiarii (profesori, studenți, admin) :crit, t1_1, 2027-01-04, 3d
+    1.2 Analiza platformelor concurente (Moodle, Coursera) :crit, t1_2, after t1_1, 2d
+    1.3 Elaborarea specificației cerințelor (SRS) :crit, t1_3, after t1_2, 4d
+    1.4 Aprobarea cerințelor de către client :crit, t1_4, after t1_3, 1d
+    section 2. Proiectare
+    2.1 Arhitectura sistemului :crit, t2_1, after t1_4, 4d
+    2.2 Proiectarea bazei de date :crit, t2_2, after t2_1, 3d
+    2.3 Design UI/UX (wireframe-uri, machete) :t2_3, after t1_4, 6d
+    2.4 Aprobarea designului :crit, t2_4, after t2_2 t2_3, 1d
+    section 3. Dezvoltare
+    3.1 Configurarea mediului și a repository-ului Git :crit, t3_1, after t2_4, 2d
+    3.2 Modul autentificare și roluri utilizatori :crit, t3_2, after t3_1, 5d
+    3.3 Modul gestionare cursuri și lecții (video, PDF) :crit, t3_3, after t3_2, 8d
+    3.4 Modul teste, quiz-uri și evaluare :t3_4, after t3_2, 7d
+    3.5 Modul forum și mesagerie :t3_5, after t3_2, 5d
+    3.6 Panou de administrare și rapoarte :crit, t3_6, after t3_3 t3_4, 6d
+    3.7 Integrarea frontend – backend :crit, t3_7, after t3_5 t3_6, 4d
+    section 4. Testare
+    4.1 Testare unitară :crit, t4_1, after t3_7, 4d
+    4.2 Testare de integrare și performanță :crit, t4_2, after t4_1, 4d
+    4.3 Corectarea defectelor :crit, t4_3, after t4_2, 4d
+    4.4 Testare de acceptanță (UAT) cu clientul :crit, t4_4, after t4_3, 3d
+    section 5. Implementare (lansare)
+    5.1 Configurarea serverului / hosting :t5_1, after t4_2, 2d
+    5.2 Deploy în producție și migrarea datelor :crit, t5_2, after t4_4 t5_1, 2d
+    5.3 Documentație și instruirea utilizatorilor :crit, t5_3, after t5_2, 3d
+    5.4 Lansarea oficială a platformei :crit, t5_4, after t5_3, 1d
+    section 6. Mentenanță
+    6.1 Monitorizare și suport tehnic :crit, t6_1, after t5_4, 10d
+    6.2 Corectări și actualizări (patch-uri) :crit, t6_2, after t5_4, 10d
+    6.3 Evaluare post-proiect și închidere :crit, t6_3, after t6_1 t6_2, 2d
